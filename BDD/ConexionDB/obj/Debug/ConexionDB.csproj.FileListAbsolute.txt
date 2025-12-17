@@ -1,0 +1,9 @@
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\bin\Debug\ConexionDB.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\bin\Debug\ConexionDB.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\bin\Debug\Dominio.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\bin\Debug\Dominio.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\obj\Debug\ConexionDB.csproj.AssemblyReference.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\obj\Debug\ConexionDB.csproj.CoreCompileInputs.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\obj\Debug\ConexionDB.csproj.Up2Date
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\obj\Debug\ConexionDB.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\ConexionDB\obj\Debug\ConexionDB.pdb

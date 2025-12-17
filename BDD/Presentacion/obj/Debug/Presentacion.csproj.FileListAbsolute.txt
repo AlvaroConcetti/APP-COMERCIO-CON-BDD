@@ -1,0 +1,17 @@
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\ConexionDB.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\Dominio.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\ConexionDB.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\bin\Debug\Dominio.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.Form1.resources
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.frmAltaArticulo.resources
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Presentacion\obj\Debug\Presentacion.Form3.resources

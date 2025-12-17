@@ -1,0 +1,6 @@
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\bin\Debug\Dominio.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\bin\Debug\Dominio.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\obj\Debug\Dominio.dll
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\TPFinal\TPFinalNivel2_Concetti\Dominio\obj\Debug\Dominio.pdb
